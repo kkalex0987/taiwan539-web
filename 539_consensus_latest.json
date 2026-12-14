@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:07:47.086636+00:00",
+  "generated_at": "2026-12-14T13:20:35.583595+00:00",
   "description": "539 全網數據聚合 — 當日共識得分與過度對齊號碼",
   "sources": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "name": "PTT樂透板_報牌討論",
-      "sample_size": 208
+      "sample_size": 181
     },
     {
       "name": "樂透堂_報號統計",
@@ -20,86 +20,86 @@
     }
   ],
   "frequency_count": {
-    "19": 30,
-    "23": 14,
-    "31": 11,
-    "34": 8,
-    "38": 10,
-    "2": 71,
-    "8": 68,
-    "30": 13,
-    "4": 77,
-    "14": 18,
-    "21": 11,
-    "1": 88,
-    "7": 30,
-    "3": 45,
-    "5": 70,
-    "9": 23,
-    "18": 41,
-    "33": 12,
-    "27": 16,
-    "36": 17,
-    "13": 13,
-    "15": 20,
+    "3": 46,
+    "5": 68,
+    "6": 46,
+    "20": 23,
     "22": 17,
-    "35": 7,
-    "26": 14,
-    "11": 42,
-    "17": 19,
-    "32": 9,
-    "6": 47,
-    "28": 16,
-    "16": 23,
-    "25": 12,
-    "24": 33,
-    "37": 11,
-    "39": 10,
-    "12": 41,
-    "10": 25,
+    "11": 46,
+    "16": 25,
+    "36": 17,
+    "2": 66,
+    "4": 78,
+    "8": 68,
+    "37": 13,
+    "12": 48,
+    "27": 13,
+    "34": 8,
+    "7": 26,
+    "13": 14,
+    "14": 25,
+    "19": 32,
+    "21": 10,
     "29": 9,
-    "20": 22
+    "25": 12,
+    "26": 14,
+    "33": 11,
+    "10": 12,
+    "17": 20,
+    "23": 12,
+    "24": 33,
+    "35": 8,
+    "1": 82,
+    "38": 5,
+    "15": 19,
+    "39": 9,
+    "28": 13,
+    "30": 14,
+    "31": 11,
+    "18": 36,
+    "9": 19,
+    "32": 8
   },
   "consensus_scores": {
     "1": 100.0,
-    "2": 80.7,
-    "3": 51.1,
-    "4": 87.5,
-    "5": 79.5,
-    "6": 53.4,
-    "7": 34.1,
-    "8": 77.3,
-    "9": 26.1,
-    "10": 28.4,
-    "11": 47.7,
-    "12": 46.6,
-    "13": 14.8,
-    "14": 20.5,
-    "15": 22.7,
-    "16": 26.1,
-    "17": 21.6,
-    "18": 46.6,
-    "19": 34.1,
-    "20": 25.0,
-    "21": 12.5,
-    "22": 19.3,
-    "23": 15.9,
-    "24": 37.5,
-    "25": 13.6,
-    "26": 15.9,
-    "27": 18.2,
-    "28": 18.2,
-    "29": 10.2,
-    "30": 14.8,
-    "31": 12.5,
-    "32": 10.2,
-    "33": 13.6,
-    "34": 9.1,
-    "35": 8.0,
-    "36": 19.3,
-    "37": 12.5,
-    "38": 11.4,
-    "39": 11.4
+    "2": 80.5,
+    "3": 56.1,
+    "4": 95.1,
+    "5": 82.9,
+    "6": 56.1,
+    "7": 31.7,
+    "8": 82.9,
+    "9": 23.2,
+    "10": 14.6,
+    "11": 56.1,
+    "12": 58.5,
+    "13": 17.1,
+    "14": 30.5,
+    "15": 23.2,
+    "16": 30.5,
+    "17": 24.4,
+    "18": 43.9,
+    "19": 39.0,
+    "20": 28.0,
+    "21": 12.2,
+    "22": 20.7,
+    "23": 14.6,
+    "24": 40.2,
+    "25": 14.6,
+    "26": 17.1,
+    "27": 15.9,
+    "28": 15.9,
+    "29": 11.0,
+    "30": 17.1,
+    "31": 13.4,
+    "32": 9.8,
+    "33": 13.4,
+    "34": 9.8,
+    "35": 9.8,
+    "36": 20.7,
+    "37": 15.9,
+    "38": 6.1,
+    "39": 11.0
   },
   "over_aligned_numbers": [
     {
@@ -108,129 +108,119 @@
     },
     {
       "number": 4,
-      "consensus_score": 87.5
-    },
-    {
-      "number": 2,
-      "consensus_score": 80.7
+      "consensus_score": 95.1
     },
     {
       "number": 5,
-      "consensus_score": 79.5
+      "consensus_score": 82.9
     },
     {
       "number": 8,
-      "consensus_score": 77.3
+      "consensus_score": 82.9
+    },
+    {
+      "number": 2,
+      "consensus_score": 80.5
     }
   ],
   "over_aligned_threshold": 60,
   "cold_calm_numbers": [
     {
       "number": 37,
-      "consensus_score": 12.5,
+      "consensus_score": 15.9,
       "omission_days": 14
     },
     {
       "number": 9,
-      "consensus_score": 26.1,
+      "consensus_score": 23.2,
       "omission_days": 13
     },
     {
       "number": 17,
-      "consensus_score": 21.6,
+      "consensus_score": 24.4,
       "omission_days": 13
     },
     {
       "number": 23,
-      "consensus_score": 15.9,
+      "consensus_score": 14.6,
       "omission_days": 13
     },
     {
       "number": 31,
-      "consensus_score": 12.5,
+      "consensus_score": 13.4,
       "omission_days": 12
     },
     {
       "number": 39,
-      "consensus_score": 11.4,
+      "consensus_score": 11.0,
       "omission_days": 12
     },
     {
       "number": 33,
-      "consensus_score": 13.6,
+      "consensus_score": 13.4,
       "omission_days": 11
     },
     {
       "number": 34,
-      "consensus_score": 9.1,
+      "consensus_score": 9.8,
       "omission_days": 11
     },
     {
       "number": 28,
-      "consensus_score": 18.2,
+      "consensus_score": 15.9,
       "omission_days": 10
     },
     {
       "number": 20,
-      "consensus_score": 25.0,
+      "consensus_score": 28.0,
       "omission_days": 8
     },
     {
       "number": 25,
-      "consensus_score": 13.6,
+      "consensus_score": 14.6,
       "omission_days": 8
     },
     {
       "number": 35,
-      "consensus_score": 8.0,
+      "consensus_score": 9.8,
       "omission_days": 8
     },
     {
-      "number": 14,
-      "consensus_score": 20.5,
-      "omission_days": 7
-    },
-    {
       "number": 13,
-      "consensus_score": 14.8,
-      "omission_days": 6
-    },
-    {
-      "number": 16,
-      "consensus_score": 26.1,
+      "consensus_score": 17.1,
       "omission_days": 6
     },
     {
       "number": 27,
-      "consensus_score": 18.2,
+      "consensus_score": 15.9,
       "omission_days": 6
     },
     {
       "number": 22,
-      "consensus_score": 19.3,
+      "consensus_score": 20.7,
       "omission_days": 5
     }
   ],
   "top5_omission": [
     {
-      "number": 20,
-      "omission_periods": 22
+      "number": 9,
+      "omission_periods": 25
     },
     {
-      "number": 29,
-      "omission_periods": 18
+      "number": 32,
+      "omission_periods": 25
     },
     {
-      "number": 10,
+      "number": 18,
       "omission_periods": 17
     },
     {
-      "number": 12,
-      "omission_periods": 16
+      "number": 28,
+      "omission_periods": 15
     },
     {
-      "number": 24,
-      "omission_periods": 14
+      "number": 30,
+      "omission_periods": 15
     }
   ],
   "master_backtest": [
