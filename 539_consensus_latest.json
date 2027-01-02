@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:25:09.399947+00:00",
+  "generated_at": "2027-01-02T05:32:36.029269+00:00",
   "description": "539 全網數據聚合 — 當日共識得分與過度對齊號碼",
   "sources": [
     {
@@ -20,182 +20,190 @@
     }
   ],
   "frequency_count": {
-    "1": 20,
-    "15": 7,
-    "16": 8,
-    "32": 9,
-    "35": 8,
-    "8": 9,
-    "17": 13,
-    "23": 8,
-    "31": 12,
-    "29": 19,
-    "30": 20,
-    "39": 10,
-    "10": 7,
-    "12": 12,
-    "20": 14,
-    "4": 6,
-    "13": 7,
-    "25": 4,
-    "33": 6,
-    "36": 5,
-    "6": 6,
-    "14": 10,
-    "21": 4,
-    "7": 8,
-    "28": 7,
-    "11": 7,
-    "19": 19,
-    "38": 3,
-    "5": 5,
-    "24": 4,
-    "37": 7,
-    "2": 5,
-    "34": 7,
+    "4": 7,
+    "7": 5,
+    "10": 6,
+    "15": 6,
+    "23": 7,
+    "19": 18,
+    "21": 5,
+    "32": 4,
+    "35": 3,
+    "6": 7,
+    "18": 21,
+    "30": 19,
+    "31": 13,
     "9": 8,
-    "26": 6,
+    "12": 14,
+    "13": 5,
+    "25": 5,
+    "38": 5,
+    "39": 9,
+    "26": 9,
+    "27": 5,
+    "37": 7,
+    "22": 13,
+    "34": 11,
+    "2": 8,
+    "5": 6,
+    "8": 7,
+    "28": 6,
+    "24": 3,
+    "33": 4,
     "3": 5,
-    "18": 18,
-    "22": 11
+    "16": 5,
+    "20": 15,
+    "36": 5,
+    "17": 11,
+    "14": 9,
+    "29": 22,
+    "1": 20,
+    "11": 6
   },
   "consensus_scores": {
-    "1": 100.0,
-    "2": 25.0,
-    "3": 25.0,
-    "4": 30.0,
-    "5": 25.0,
-    "6": 30.0,
-    "7": 40.0,
-    "8": 45.0,
-    "9": 40.0,
-    "10": 35.0,
-    "11": 35.0,
-    "12": 60.0,
-    "13": 35.0,
-    "14": 50.0,
-    "15": 35.0,
-    "16": 40.0,
-    "17": 65.0,
-    "18": 90.0,
-    "19": 95.0,
-    "20": 70.0,
-    "21": 20.0,
-    "22": 55.0,
-    "23": 40.0,
-    "24": 20.0,
-    "25": 20.0,
-    "26": 30.0,
-    "27": 0.0,
-    "28": 35.0,
-    "29": 95.0,
-    "30": 100.0,
-    "31": 60.0,
-    "32": 45.0,
-    "33": 30.0,
-    "34": 35.0,
-    "35": 40.0,
-    "36": 25.0,
-    "37": 35.0,
-    "38": 15.0,
-    "39": 50.0
+    "1": 90.9,
+    "2": 36.4,
+    "3": 22.7,
+    "4": 31.8,
+    "5": 27.3,
+    "6": 31.8,
+    "7": 22.7,
+    "8": 31.8,
+    "9": 36.4,
+    "10": 27.3,
+    "11": 27.3,
+    "12": 63.6,
+    "13": 22.7,
+    "14": 40.9,
+    "15": 27.3,
+    "16": 22.7,
+    "17": 50.0,
+    "18": 95.5,
+    "19": 81.8,
+    "20": 68.2,
+    "21": 22.7,
+    "22": 59.1,
+    "23": 31.8,
+    "24": 13.6,
+    "25": 22.7,
+    "26": 40.9,
+    "27": 22.7,
+    "28": 27.3,
+    "29": 100.0,
+    "30": 86.4,
+    "31": 59.1,
+    "32": 18.2,
+    "33": 18.2,
+    "34": 50.0,
+    "35": 13.6,
+    "36": 22.7,
+    "37": 31.8,
+    "38": 22.7,
+    "39": 40.9
   },
   "over_aligned_numbers": [
     {
-      "number": 1,
-      "consensus_score": 100.0
-    },
-    {
-      "number": 30,
-      "consensus_score": 100.0
-    },
-    {
-      "number": 19,
-      "consensus_score": 95.0
-    },
-    {
       "number": 29,
-      "consensus_score": 95.0
+      "consensus_score": 100.0
     },
     {
       "number": 18,
-      "consensus_score": 90.0
+      "consensus_score": 95.5
+    },
+    {
+      "number": 1,
+      "consensus_score": 90.9
+    },
+    {
+      "number": 30,
+      "consensus_score": 86.4
+    },
+    {
+      "number": 19,
+      "consensus_score": 81.8
     },
     {
       "number": 20,
-      "consensus_score": 70.0
-    },
-    {
-      "number": 17,
-      "consensus_score": 65.0
+      "consensus_score": 68.2
     },
     {
       "number": 12,
-      "consensus_score": 60.0
-    },
-    {
-      "number": 31,
-      "consensus_score": 60.0
+      "consensus_score": 63.6
     }
   ],
   "over_aligned_threshold": 60,
   "cold_calm_numbers": [
     {
       "number": 33,
-      "consensus_score": 30.0,
+      "consensus_score": 18.2,
       "omission_days": 11
     },
     {
       "number": 24,
-      "consensus_score": 20.0,
+      "consensus_score": 13.6,
+      "omission_days": 10
+    },
+    {
+      "number": 28,
+      "consensus_score": 27.3,
       "omission_days": 10
     },
     {
       "number": 3,
-      "consensus_score": 25.0,
+      "consensus_score": 22.7,
       "omission_days": 8
     },
     {
       "number": 25,
-      "consensus_score": 20.0,
+      "consensus_score": 22.7,
       "omission_days": 8
     },
     {
-      "number": 4,
-      "consensus_score": 30.0,
-      "omission_days": 7
+      "number": 35,
+      "consensus_score": 13.6,
+      "omission_days": 8
     },
     {
       "number": 5,
-      "consensus_score": 25.0,
+      "consensus_score": 27.3,
       "omission_days": 7
     },
     {
+      "number": 13,
+      "consensus_score": 22.7,
+      "omission_days": 6
+    },
+    {
+      "number": 16,
+      "consensus_score": 22.7,
+      "omission_days": 6
+    },
+    {
       "number": 27,
-      "consensus_score": 0.0,
+      "consensus_score": 22.7,
       "omission_days": 6
     }
   ],
   "top5_omission": [
     {
-      "number": 27,
-      "omission_periods": 25
+      "number": 11,
+      "omission_periods": 22
     },
     {
-      "number": 22,
-      "omission_periods": 23
+      "number": 1,
+      "omission_periods": 16
     },
     {
-      "number": 18,
-      "omission_periods": 21
+      "number": 14,
+      "omission_periods": 15
     },
     {
-      "number": 3,
-      "omission_periods": 19
+      "number": 29,
+      "omission_periods": 15
     },
     {
-      "number": 26,
-      "omission_periods": 18
+      "number": 17,
+      "omission_periods": 10
     }
   ],
   "master_backtest": [
